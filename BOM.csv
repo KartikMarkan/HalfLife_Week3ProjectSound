@@ -1,0 +1,12 @@
+Item,Qty,Supplier,Cost/item,Total Cost,link
+U1 - Seeed XIAO ESP32-S3 (113991114),1,DigiKey,$7.49,$7.49,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/113991114/19285530
+U2 - MCP23017-E/SP DIP-28,1,DigiKey,$1.69,$1.69,https://www.digikey.com/en/products/detail/microchip-technology/MCP23017-E-SP/894272
+C1 - 100nF 50V capacitor (2.5mm pitch),1,DigiKey,$0.28,$0.28,https://www.digikey.com/en/products/detail/tdk-corporation/FA18X7R1H104KNU00/7384204
+R1-R6 - 510 ohm 1/4W axial resistor,6,DigiKey,$0.11,$0.66,https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-510R/2306
+R7 R8 R11 - 10k ohm 1/4W axial resistor,3,DigiKey,$0.10,$0.30,https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-10K/338
+R9 R10 - 4.7k ohm 1/4W axial resistor,2,DigiKey,$0.10,$0.20,https://www.digikey.com/en/products/detail/yageo/CFR-25JB-52-4K7/1846
+RV1 - Bourns PTA4543-2015DPB103 10k slide potentiometer,1,DigiKey,$2.07,$2.07,https://www.digikey.com/en/products/detail/bourns-inc/PTA4543-2015DPB103/3534245
+SW1 - Alps EC11E18244A5 rotary encoder with push switch,1,DigiKey,$5.38,$5.38,https://www.digikey.com/en/products/detail/alps-alpine/EC11E18244A5/21721665
+SW2 SW3 - 6mm through-hole tactile pushbutton,2,DigiKey,$0.19,$0.38,https://www.digikey.com/en/products/detail/gct/SWT0325-073016TSK/28022330
+Custom 2-layer PCB fabrication (one batch; includes J1-J6 copper touch pads),1,JLCPCB,$2.00,$2.00,https://jlcpcb.com/
+Estimated total shipping,1,,,$0.00,
