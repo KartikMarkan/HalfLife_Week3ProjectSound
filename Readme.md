@@ -95,5 +95,12 @@ e
 
 ![Image1:](Images/week3-ssch.png)
 
+![Image2:](Images/voltagepowers.png)
+
+![Image3:](Images/resitorpcitures.png)
+
+![Image4:](Images/buttomimages.png)
+
+
 
 
