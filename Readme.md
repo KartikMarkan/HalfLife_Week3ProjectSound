@@ -93,7 +93,7 @@ Made for Hack Club Half Life – Week 3.
 P.S: Pictures of NEW PCB PROCESS HERE(I updated README according to my new pcb!):
 e
 
-![Screenshot of my app](assets/screenshot.png)
+![Image1:](week3-ssch.png)
 
 
 
